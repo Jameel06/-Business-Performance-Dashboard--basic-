@@ -34,7 +34,7 @@ df = pd.read_csv("business_performance_dataset.csv")
 # ==========================================
 
 df = df.drop_duplicates()
-df.fillna(method='ffill', inplace=True)
+df = df.ffill()
 
 # ==========================================
 # 🎛 SIDEBAR FILTER
